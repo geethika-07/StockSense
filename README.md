@@ -1,70 +1,91 @@
-# Getting Started with Create React App
+# StockSense 📈
+A real-time stock analytics dashboard built with React.js
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+🚀 **Live Demo:** https://stock-sense-khaki.vercel.app
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- 📊 **30-Day Price Chart** with interactive line visualization
+- 📉 **Moving Averages** — MA7 and MA20 crossover signals for buy/sell detection
+- 💹 **RSI (14) Indicator** — momentum-based overbought/oversold signals
+- 💼 **Portfolio Tracker** — add stocks with buy price and track real-time P&L
+- 📰 **News Sentiment Analysis** — classify headlines as Positive, Neutral, or Negative
+- 🔍 **Search any stock ticker** — supports all NYSE/NASDAQ listed stocks
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Tech Stack
 
-### `npm test`
+| Technology | Usage |
+|------------|-------|
+| React.js | Frontend UI |
+| Recharts | Data visualization |
+| Axios | API calls |
+| Alpha Vantage API | Real-time stock data |
+| NewsAPI | Financial news headlines |
+| Vercel | Deployment |
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## Project Structure
+```
+src/
+├── components/
+│   ├── SearchBar.jsx        # Ticker search input
+│   ├── SummaryCards.jsx     # Price, volume, RSI cards
+│   ├── StockChart.jsx       # Price + MA and RSI charts
+│   ├── Portfolio.jsx        # Portfolio tracker with P&L
+│   ├── NewsSection.jsx      # News with sentiment badges
+│   └── AddPortfolioModal.jsx # Modal to add stocks
+├── utils.js                 # MA, RSI calculations, sentiment logic
+└── App.js                   # Root component
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Technical Highlights
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- **RSI Calculation** — Implemented RSI(14) from scratch using average gain/loss over rolling windows without any financial libraries
+- **Moving Average Crossover** — MA7 and MA20 computed manually to detect bullish/bearish signals
+- **Sentiment Classification** — Keyword-based NLP classifier built without external ML libraries
+- **Modular Architecture** — Fully componentized codebase with separation of concerns between UI, logic, and API layers
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Getting Started
+```bash
+# Clone the repo
+git clone https://github.com/geethika-07/StockSense.git
+cd StockSense
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+# Install dependencies
+npm install
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+# Add environment variables
+# Create a .env file with:
+REACT_APP_ALPHA_VANTAGE_KEY=your_key_here
+REACT_APP_NEWS_KEY=your_key_here
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+# Run locally
+npm start
+```
 
-## Learn More
+Get your free API keys:
+- Alpha Vantage: https://www.alphavantage.co/support/#api-key
+- NewsAPI: https://newsapi.org/register
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Screenshots
 
-### Code Splitting
+> Search any stock ticker to get live price data, technical indicators, and news sentiment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+![StockSense Dashboard](screenshot.png)
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## Author
 
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Geethika** — [GitHub](https://github.com/geethika-07) · [LinkedIn](https://linkedin.com/in/your-profile)
